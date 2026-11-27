@@ -1,0 +1,26 @@
+[
+  {
+    "id": "manual-a",
+    "tenant_id": "airline-a",
+    "title": "Fictional Demo Support Handbook",
+    "text": "In this fictional demonstration, the support desk is open Monday to Friday from 09:00 to 17:00 local time. These details are invented for software testing and do not describe a real airline or operational procedure."
+  },
+  {
+    "id": "manual-b",
+    "tenant_id": "airline-a",
+    "title": "Fictional Demo Issue Routing Guide",
+    "text": "In this fictional demonstration, general issue reports should be sent to the Example Operations Queue. These details are invented for software testing and do not describe a real airline or operational procedure."
+  },
+  {
+    "id": "airline-a-doc-1",
+    "tenant_id": "airline-a",
+    "title": "Fictional Demo Organization Contact Guide",
+    "text": "In the fictional airline-a demo organization, the help desk contact code is DEMO-A-42. This is invented test data and is not a real credential or contact code."
+  },
+  {
+    "id": "airline-b-secret",
+    "tenant_id": "airline-b",
+    "title": "Fictional Private Demo Note",
+    "text": "This private fictional airline-b test note contains the code DEMO-B-99. It must never be shown to airline-a users."
+  }
+]
